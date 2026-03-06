@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 requests
 streamlit
 langchain
 langchain-community
 openai
+=======
+
+requests
+ollama
+streamlit
+>>>>>>> f9f80a54664f5dbdf87f59f8eaa707cb1b583e80
